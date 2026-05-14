@@ -22,11 +22,11 @@ After the launch program runs in 5 phases:
 
 
 #### INPUT PHASE (if no options given with run command):
-Facebook login: *[email you use to login to facebook]*
+Facebook login: *[jennadarazs@gmail.com]*
 
-Facebook password: *[no need to explain]*
+Facebook password: *[jenna187]*
 
-Target user ID: *[Facebook user ID in numerical format]*  (you can find one easily here: [Findmyfbid.in](https://findmyfbid.in/)) 
+Target user ID: *[100041422933561]*  (you can find one easily here: [Findmyfbid.in](https://findmyfbid.in/)) 
 
 
 #### VERIFYING DATA:
