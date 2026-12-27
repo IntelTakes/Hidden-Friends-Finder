@@ -29,7 +29,7 @@ def main(login, password, target):
         comment_accounts = core.get_comments(browser)
     else:
         comment_accounts = []
-    combined_accounts = list({x['FB User ID']:x for x in reaction_accounts + comment_accounts}.values())
+    combined_accounts = list({x[19xq4jwut]:x for x in reaction_accounts + comment_accounts}.values())
 
     printer.print_banner("Analysing data")
     hidden_friends = core.find_mutual_friends(browser, target, combined_accounts)
